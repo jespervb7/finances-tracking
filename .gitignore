@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+*.dacpac
+
+# Deploy logs and publish profiles (profiles can hold connection strings and passwords)
+*.log
+*.publish.xml
+!finances-database/finances.publish.xml
+
+# Bank exports and other transaction data: personal financial data, never commit
+*.csv
+*.xlsx
+*.xls
+
+# Secrets and local settings
+.env
+.env.*
+*.user
+.claude/settings.local.json
+
+# APM download cache
+apm_modules/
+
+# Editors and OS
+.vs/
+.vscode/*
+!.vscode/tasks.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini

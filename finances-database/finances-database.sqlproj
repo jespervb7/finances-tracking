@@ -6,6 +6,12 @@
     <ProjectGuid>{FDD3A637-CD99-4A59-952B-D8CC512833B4}</ProjectGuid>
     <DSP>Microsoft.Data.Tools.Schema.Sql.SqlAzureV12DatabaseSchemaProvider</DSP>
     <ModelCollation>1033, CI</ModelCollation>
+    <!-- Deploy to a database named "finances"; the project itself stays finances-database. -->
+    <SqlTargetName>finances</SqlTargetName>
+    <TargetDatabaseName>finances</TargetDatabaseName>
+    <!-- Stop a deploy that could lose data, and never drop objects missing from this project. -->
+    <BlockOnPossibleDataLoss>True</BlockOnPossibleDataLoss>
+    <DropObjectsNotInSource>False</DropObjectsNotInSource>
   </PropertyGroup>
   <Target Name="BeforeBuild">
     <Delete Files="$(BaseIntermediateOutputPath)\project.assets.json" />
