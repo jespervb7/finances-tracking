@@ -1,0 +1,7 @@
+c:\Users\jespe\Coding\finances-tracking\finances-database\bin\Debug\finances-database.dacpac
+c:\Users\jespe\Coding\finances-tracking\finances-database\obj\Debug\Model.xml
+c:\Users\jespe\Coding\finances-tracking\finances-database\obj\Debug\refactor.xml
+c:\Users\jespe\Coding\finances-tracking\finances-database\obj\Debug\postdeploy.sql
+c:\Users\jespe\Coding\finances-tracking\finances-database\obj\Debug\predeploy.sql
+c:\Users\jespe\Coding\finances-tracking\finances-database\obj\Debug\preplan.sql
+C:\Users\jespe\AppData\Local\Temp\claude\s\322325477867\scratchpad\build\finances-database.dacpac

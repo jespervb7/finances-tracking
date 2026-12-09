@@ -1,0 +1,6 @@
+name: finances-tracking
+version: 0.1.0
+targets: [claude, copilot, codex]
+dependencies:
+  apm:
+    - OWNER/REPO#v1.0.0  # PLACEHOLDER: shared conventions package, pinned to a release tag
